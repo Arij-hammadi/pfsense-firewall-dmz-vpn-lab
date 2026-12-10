@@ -1,0 +1,10 @@
+# Lines changed/added in the exported OpenVPN profile (the full .ovpn is NOT published:
+# it contains the user's private key and the TLS key).
+
+# Test from the LAN client: reach the server through pfSense's LAN address
+remote 192.168.11.1 1194 tcp
+
+# Do not install the routes pushed by the server (192.168.11.0/24 would contain the
+# VPN server itself and create a routing loop); route only the DMZ through the tunnel
+route-nopull
+route 192.168.12.0 255.255.255.0

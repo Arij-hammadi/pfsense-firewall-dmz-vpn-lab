@@ -1,0 +1,25 @@
+# ---- Secrets: never publish ----
+# pfSense backups (CA and certificate private keys, TLS key, password hashes)
+*.xml
+# VPN profiles (vpnuser private key + TLS key) and their backups
+*.ovpn
+*.home-backup
+# Keys and certificates
+*.key
+*.p12
+*.pem
+*.crt
+# Packet captures (real traffic)
+*.pcap
+*.pcapng
+
+# ---- Large or third-party files ----
+*.exe
+*.msi
+*.iso
+*.gz
+*.vdi
+
+# ---- Windows system files ----
+Thumbs.db
+desktop.ini

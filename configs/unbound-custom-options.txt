@@ -1,0 +1,6 @@
+# pfSense — Services > DNS Resolver > General Settings > Custom options
+# Answers NXDOMAIN for these domains and all their subdomains.
+server:
+local-zone: "facebook.com" always_nxdomain
+local-zone: "facebook.net" always_nxdomain
+local-zone: "fb.com" always_nxdomain
